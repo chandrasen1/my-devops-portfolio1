@@ -17,3 +17,6 @@ In this project, I have configured a **Jenkins Freestyle Job** to:
 
 ---
 *“The best way to predict the future is to automate it.”*
+## 🏏 My Interests
+* **Cricket:** I am a passionate cricket player and fan.
+* **Reading:** I love reading books to learn new things.
